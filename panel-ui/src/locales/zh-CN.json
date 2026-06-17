@@ -1,0 +1,24 @@
+{
+  "translation": {
+    "dashboard": "仪表盘", "servers": "节点管理", "detect": "检测管理",
+    "ddns": "DDNS管理", "settings": "设置", "login": "登录", "logout": "退出",
+    "online": "在线", "offline": "离线", "unknown": "未知",
+    "name": "名称", "status": "状态", "remark": "备注", "actions": "操作",
+    "add": "添加", "edit": "编辑", "delete": "删除", "save": "保存", "cancel": "取消",
+    "confirm_delete": "确定删除吗？", "success": "成功", "error": "错误",
+    "cpu": "CPU", "ram": "内存", "disk": "硬盘", "uptime": "在线时长",
+    "net_in": "入", "net_out": "出", "latency": "延迟",
+    "username": "用户名", "password": "密码", "submit": "提交",
+    "setup_title": "初始化 VPStatus", "setup_desc": "创建管理员账户",
+    "totp_code": "TOTP 验证码", "enable_totp": "启用 TOTP", "disable_totp": "禁用 TOTP",
+    "mode": "模式", "interval": "更新间隔", "host": "主机", "port": "端口",
+    "terminal": "终端", "files": "文件管理", "firewall": "防火墙",
+    "tasks": "计划任务", "services": "服务管理", "card_view": "卡片", "list_view": "列表",
+    "loading": "加载中...", "no_data": "暂无数据", "refresh": "刷新",
+    "site_name": "站点名称", "public_dashboard": "公开仪表盘",
+    "registration_key": "注册密钥", "copy": "复制", "copied": "已复制",
+    "install_cmd": "安装命令", "platform": "平台", "domain": "域名",
+    "protocol": "协议", "target": "目标", "type": "类型",
+    "dark_mode": "暗黑模式", "light_mode": "亮色模式"
+  }
+}

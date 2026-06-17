@@ -1,0 +1,24 @@
+{
+  "translation": {
+    "dashboard": "Dashboard", "servers": "Servers", "detect": "Detections",
+    "ddns": "DDNS", "settings": "Settings", "login": "Login", "logout": "Logout",
+    "online": "Online", "offline": "Offline", "unknown": "Unknown",
+    "name": "Name", "status": "Status", "remark": "Remark", "actions": "Actions",
+    "add": "Add", "edit": "Edit", "delete": "Delete", "save": "Save", "cancel": "Cancel",
+    "confirm_delete": "Are you sure to delete?", "success": "Success", "error": "Error",
+    "cpu": "CPU", "ram": "RAM", "disk": "Disk", "uptime": "Uptime",
+    "net_in": "In", "net_out": "Out", "latency": "Latency",
+    "username": "Username", "password": "Password", "submit": "Submit",
+    "setup_title": "Initialize VPStatus", "setup_desc": "Create the administrator account",
+    "totp_code": "TOTP Code", "enable_totp": "Enable TOTP", "disable_totp": "Disable TOTP",
+    "mode": "Mode", "interval": "Interval", "host": "Host", "port": "Port",
+    "terminal": "Terminal", "files": "Files", "firewall": "Firewall",
+    "tasks": "Tasks", "services": "Services", "card_view": "Card", "list_view": "List",
+    "loading": "Loading...", "no_data": "No data", "refresh": "Refresh",
+    "site_name": "Site Name", "public_dashboard": "Public Dashboard",
+    "registration_key": "Registration Key", "copy": "Copy", "copied": "Copied",
+    "install_cmd": "Install Command", "platform": "Platform", "domain": "Domain",
+    "protocol": "Protocol", "target": "Target", "type": "Type",
+    "dark_mode": "Dark Mode", "light_mode": "Light Mode"
+  }
+}

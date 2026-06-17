@@ -1,0 +1,32 @@
+name = "vpstatus-work"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vpstatus-data"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[[durable_objects.bindings]]
+name = "TERMINAL_DO"
+class_name = "TerminalDO"
+
+[[durable_objects.bindings]]
+name = "FILE_DO"
+class_name = "FileDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TerminalDO", "FileDO"]
+
+[assets]
+directory = "../panel-ui/dist"
+binding = "ASSETS"
+
+[vars]
+ENVIRONMENT = "production"

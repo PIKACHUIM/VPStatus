@@ -1,0 +1,25 @@
+{
+  "name": "panel-cf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 execute vpstatus --file=src/db/schema.sql",
+    "db:migrate:local": "wrangler d1 execute vpstatus --local --file=src/db/schema.sql"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@hono/node-server": "^2.0.5",
+    "hono": "^4.12.25",
+    "otpauth": "^9.5.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260616.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.100.0"
+  }
+}
